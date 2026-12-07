@@ -1,43 +1,30 @@
-# 26-w05-web-plan
+# 보안회사 웹사이트 (Plan 모드)
 
-5주차 실습② — **보안회사 원페이지 웹사이트 (Plan 기반 제작)**
+5주차 실습으로 만든 보안회사 원페이지 웹사이트 Sentra Security입니다.
 
-방금 인라인으로 만든 것과 **동일한 요구사항**의 보안회사 웹사이트를, 이번엔 GitHub Copilot **Plan 모드**로 계획을 먼저 세운 뒤 **Start Implementation**으로 Agent에게 실행을 넘겨 완성하는 실습입니다.
+## 소개
 
-## 시작하기
+- 인라인 버전과 같은 요구사항을 GitHub Copilot Plan 모드로 계획부터 세운 뒤, Agent에게 구현을 맡겨 다시 만든 사이트
+- 구성: 메뉴(Hero / Services / About / Contact), 회로 기판 배경의 히어로 영역, 서비스 카드 3개와 서비스별 상세 페이지(취약점 진단, 모의해킹, 보안 컨설팅), 회사 소개, 연락처
+- 인라인 버전보다 디자인이 정돈되고, 서비스 상세 페이지까지 갖춘 형태로 완성됨
 
-1. 이 저장소를 **Fork**
-2. Fork한 저장소를 로컬에 **Clone**
-3. [`guide.md`](./guide.md)를 따라 순서대로 진행
+## 만든 방식
 
-## 만들 결과물 (지난 실습과 동일)
-
-```
-nav (앵커링크: Hero / Services / About / Contact)
- └─ hero (회사 슬로건 + 버튼)
- └─ services (서비스 카드 3개, 각 카드에 "자세히 보기" 링크)
- └─ about (회사 소개)
- └─ contact/footer (연락처)
-```
-
-파일 구성: `index.html` / `style.css` / `script.js`
-
-## 오늘 쓰는 방식
-
-```
+```text
 [Plan] 계획 세우기 (코드 변경 없음)
     ↓ "Start Implementation" 클릭
 [Agent] 계획대로 파일 생성·수정 (실행)
 ```
 
-## 배포
+## 사용 기술
 
-GitHub Pages로 배포합니다. 자세한 방법은 `guide.md`를 참고하세요.
+- HTML / CSS / JavaScript
+- GitHub Copilot Plan 모드 + Agent
 
-## 제출
+## 배포 링크
 
-작업이 끝나면 이 저장소(`26-w05-web-plan`)의 `main` 브랜치로 Pull Request를 보내주세요. PR에는 인라인 결과물과의 비교 소감도 함께 남겨주세요.
+- https://mojodori.github.io/26-w05-web-plan/
 
----
+## 실습 안내
 
-전체 로드맵은 [`webdev-26`](https://github.com/kopo-kangseo-cybersec/webdev-26)에서 확인할 수 있습니다.
+실습 순서는 [`guide.md`](./guide.md)를 참고하세요.
